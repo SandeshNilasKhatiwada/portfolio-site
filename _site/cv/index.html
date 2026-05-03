@@ -1,0 +1,1271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Sandesh Nilas Khatiwada | Senior Full Stack Engineer</title>
+    <meta
+      name="description"
+      content="Resume of Sandesh Nilas Khatiwada — Senior Full Stack Engineer with 3+ years of experience in PERN stack, MERN stack, AWS serverless, Docker, and technical leadership. Available for remote opportunities worldwide."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.sandeshnilas.com.np/cv/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --accent: #e86500;
+        --text: #1a1a2e;
+        --muted: #555566;
+        --border: #e0e0e8;
+        --tag-bg: #eef1fb;
+        --tag-txt: #2a3a6e;
+        --tag-bdr: #c5cff0;
+        --page-bg: #f0f2f5;
+        --white: #ffffff;
+      }
+
+      body {
+        font-family: "Inter", Arial, Helvetica, sans-serif;
+        font-size: 10pt;
+        line-height: 1.55;
+        color: var(--text);
+        background: var(--page-bg);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* ── Controls bar (screen only) ─────────────── */
+      .cv-controls {
+        position: sticky;
+        top: 0;
+        z-index: 200;
+        background: #12172b;
+        padding: 10px 24px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+      }
+      .cv-controls-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .cv-back {
+        color: #94a3b8;
+        text-decoration: none;
+        font-size: 0.82rem;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        transition: color 0.18s;
+      }
+      .cv-back:hover {
+        color: #fff;
+      }
+      .cv-controls-right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .cv-label {
+        font-size: 0.78rem;
+        color: #64748b;
+      }
+      .cv-print-btn {
+        background: var(--accent);
+        color: #fff;
+        border: none;
+        padding: 8px 22px;
+        border-radius: 6px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition:
+          background 0.18s,
+          transform 0.14s,
+          box-shadow 0.18s;
+        box-shadow: 0 2px 8px rgba(232, 101, 0, 0.35);
+      }
+      .cv-print-btn:hover {
+        background: #cc5800;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 14px rgba(232, 101, 0, 0.45);
+      }
+      .cv-print-btn:active {
+        transform: none;
+      }
+
+      /* ── Wrapper ────────────────────────────────── */
+      .cv-wrapper {
+        padding: 28px 16px 72px;
+        min-height: calc(100vh - 52px);
+      }
+
+      /* ── Document card ──────────────────────────── */
+      .cv-document {
+        background: var(--white);
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 48px 56px;
+        box-shadow: 0 4px 28px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        border-top: 4px solid var(--accent);
+      }
+
+      /* ── CV Header ──────────────────────────────── */
+      .cv-header {
+        border-bottom: 1.5px solid var(--border);
+        padding-bottom: 18px;
+        margin-bottom: 26px;
+      }
+      .cv-name {
+        font-size: 26pt;
+        font-weight: 700;
+        letter-spacing: -0.4px;
+        line-height: 1.1;
+        color: var(--text);
+      }
+      .cv-headline {
+        font-size: 12.5pt;
+        font-weight: 500;
+        color: var(--accent);
+        margin: 5px 0 14px;
+      }
+      .cv-contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        font-size: 9pt;
+        color: var(--muted);
+      }
+      .cv-contact-row span {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .cv-contact-row i {
+        color: var(--accent);
+      }
+      .cv-contact-row a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .cv-contact-row a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+
+      /* ── Sections ───────────────────────────────── */
+      .cv-section {
+        margin-bottom: 22px;
+      }
+      .cv-section-title {
+        font-size: 8.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--text);
+        padding-bottom: 5px;
+        margin-bottom: 12px;
+        border-bottom: 2px solid var(--accent);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .cv-section-title i {
+        color: var(--accent);
+        font-size: 9pt;
+      }
+
+      /* ── Summary ────────────────────────────────── */
+      .cv-summary {
+        font-size: 9.5pt;
+        line-height: 1.7;
+        color: #333;
+      }
+
+      /* ── Skills grid ────────────────────────────── */
+      .cv-skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px 28px;
+      }
+      .cv-skill-row {
+        display: flex;
+        gap: 8px;
+        font-size: 9pt;
+        line-height: 1.45;
+      }
+      .cv-skill-cat {
+        font-weight: 600;
+        color: var(--text);
+        min-width: 118px;
+        flex-shrink: 0;
+      }
+      .cv-skill-val {
+        color: var(--muted);
+      }
+
+      /* ── Experience ─────────────────────────────── */
+      .cv-job {
+        margin-bottom: 18px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid #f0f0f4;
+        page-break-inside: avoid;
+      }
+      .cv-job:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+      .cv-job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 2px;
+      }
+      .cv-job-title {
+        font-size: 11pt;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .cv-job-period {
+        font-size: 9pt;
+        color: var(--muted);
+        font-weight: 500;
+        white-space: nowrap;
+        background: #f5f5fb;
+        border: 1px solid var(--border);
+        padding: 2px 8px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+      .cv-job-meta {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 7px;
+        flex-wrap: wrap;
+      }
+      .cv-job-company {
+        font-size: 10pt;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .cv-job-location {
+        font-size: 8.5pt;
+        color: var(--muted);
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .cv-job-desc {
+        font-size: 9.5pt;
+        color: #333;
+        line-height: 1.65;
+        margin-bottom: 8px;
+      }
+      .cv-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .cv-tag {
+        background: var(--tag-bg);
+        color: var(--tag-txt);
+        border: 1px solid var(--tag-bdr);
+        padding: 2px 8px;
+        border-radius: 3px;
+        font-size: 8pt;
+        font-weight: 500;
+      }
+
+      /* ── Projects ───────────────────────────────── */
+      .cv-projects-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 24px;
+      }
+      .cv-project {
+        page-break-inside: avoid;
+      }
+      .cv-project-header {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 3px;
+      }
+      .cv-project-title {
+        font-size: 10pt;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .cv-project-url {
+        font-size: 8pt;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .cv-project-url:hover {
+        text-decoration: underline;
+      }
+      .cv-project-desc {
+        font-size: 8.5pt;
+        color: var(--muted);
+        line-height: 1.55;
+        margin-bottom: 5px;
+      }
+
+      /* ── Education ──────────────────────────────── */
+      .cv-edu-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .cv-edu-degree {
+        font-size: 10.5pt;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 2px;
+      }
+      .cv-edu-school {
+        font-size: 9.5pt;
+        font-weight: 500;
+        color: var(--accent);
+      }
+      .cv-edu-period {
+        font-size: 9pt;
+        color: var(--muted);
+        white-space: nowrap;
+        background: #f5f5fb;
+        border: 1px solid var(--border);
+        padding: 2px 8px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+
+      /* ── Additional ─────────────────────────────── */
+      .cv-additional-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 6px 20px;
+      }
+
+      /* ── Print ──────────────────────────────────── */
+      @media print {
+        @page {
+          size: A4;
+          margin: 14mm 18mm;
+        }
+        body {
+          background: white !important;
+          font-size: 9pt;
+        }
+        .cv-controls {
+          display: none !important;
+        }
+        .cv-wrapper {
+          padding: 0 !important;
+        }
+        .cv-document {
+          box-shadow: none !important;
+          border-radius: 0 !important;
+          border-top: 3px solid var(--accent) !important;
+          padding: 0 !important;
+          max-width: 100% !important;
+        }
+        .cv-job-period,
+        .cv-edu-period {
+          background: transparent !important;
+          border-color: #ccc !important;
+        }
+        .cv-tag {
+          background: transparent !important;
+          border-color: #bbb !important;
+        }
+        a {
+          text-decoration: none !important;
+        }
+        .cv-projects-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .cv-additional-grid {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+
+      /* ── Mobile ─────────────────────────────────── */
+      @media (max-width: 640px) {
+        .cv-document {
+          padding: 24px 18px;
+        }
+        .cv-name {
+          font-size: 18pt;
+        }
+        .cv-skills-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-projects-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-additional-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-job-header {
+          flex-direction: column;
+          gap: 4px;
+        }
+        .cv-edu-item {
+          flex-direction: column;
+          gap: 4px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Controls: visible on screen, hidden on print -->
+    <div class="cv-controls">
+      <div class="cv-controls-inner">
+        <a href="/" class="cv-back">
+          <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </a>
+        <div class="cv-controls-right">
+          <span class="cv-label"
+            >Open in browser &rarr; print &rarr; Save as PDF</span
+          >
+          <button
+            onclick="window.print()"
+            class="cv-print-btn"
+            aria-label="Download CV as PDF"
+          >
+            <i class="fas fa-file-pdf"></i> Download PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CV Document -->
+    <main class="cv-wrapper" role="main">
+      <article
+        class="cv-document"
+        itemscope
+        itemtype="https://schema.org/Person"
+      >
+        <!-- ═══════════════════════════════════════════════════
+     HEADER
+════════════════════════════════════════════════════ -->
+<header class="cv-header">
+  <h1 class="cv-name" itemprop="name">Sandesh Nilas Khatiwada</h1>
+  <div class="cv-headline" itemprop="jobTitle">
+    Senior Full Stack Engineer &amp; Technical Lead
+  </div>
+  <div class="cv-contact-row">
+    <span itemprop="email">
+      <i class="fas fa-envelope" aria-hidden="true"></i>
+      <a href="mailto:ksandresh1@gmail.com">ksandresh1@gmail.com</a>
+    </span>
+    <span
+      itemprop="address"
+      itemscope
+      itemtype="https://schema.org/PostalAddress"
+    >
+      <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+      <span itemprop="addressLocality">Kathmandu</span>,
+      <span itemprop="addressCountry">Nepal</span>
+      &middot; Open to Remote
+    </span>
+    <span>
+      <i class="fab fa-linkedin" aria-hidden="true"></i>
+      <a
+        href="https://www.linkedin.com/in/sandeshnilas-khatiwada-9b503b280"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        linkedin.com/in/sandeshnilas-khatiwada-9b503b280
+      </a>
+    </span>
+    <span>
+      <i class="fab fa-github" aria-hidden="true"></i>
+      <a
+        href="https://github.com/SandeshNilasKhatiwada"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        github.com/SandeshNilasKhatiwada
+      </a>
+    </span>
+    <span>
+      <i class="fas fa-globe" aria-hidden="true"></i>
+      <a
+        href="https://www.sandeshnilas.com.np"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        sandeshnilas.com.np
+      </a>
+    </span>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════
+     PROFESSIONAL SUMMARY
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-summary">
+  <h2 class="cv-section-title" id="cv-summary">
+    <i class="fas fa-user" aria-hidden="true"></i> Professional Summary
+  </h2>
+  <p class="cv-summary" itemprop="description">
+    Senior Full Stack Engineer with 3+ years of experience designing, building,
+    and scaling high-performance web applications for U.S.-based and
+    international clients. Proven expertise in PERN (PostgreSQL, Express, React,
+    Node.js) and MERN stacks, AWS serverless infrastructure (Lambda, S3,
+    CloudFront), Docker-based containerization, and automated CI/CD pipelines.
+    Delivered mission-critical systems including a Data-as-a-Service platform
+    for U.S. immigration analytics and a healthcare case-tracking application
+    for the Women's Refugee Commission. Experienced technical leader with a
+    track record of mentoring junior engineers, architecting scalable database
+    schemas, and reducing deployment errors by 40%. Available immediately for
+    senior engineering, full-stack, or technical-lead roles (remote strongly
+    preferred).
+  </p>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     TECHNICAL SKILLS
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-skills">
+  <h2 class="cv-section-title" id="cv-skills">
+    <i class="fas fa-code" aria-hidden="true"></i> Technical Skills
+  </h2>
+  <div class="cv-skills-grid">
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Languages</span>
+      <span class="cv-skill-val"
+        >JavaScript (ES2022+), TypeScript, SQL, HTML5, CSS3</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Frontend</span>
+      <span class="cv-skill-val"
+        >React.js, Next.js, D3.js, Tailwind CSS, Responsive Design</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Backend</span>
+      <span class="cv-skill-val"
+        >Node.js, Express.js, RESTful APIs, GraphQL, Middleware</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Databases</span>
+      <span class="cv-skill-val"
+        >PostgreSQL, MySQL, MongoDB, Redis (caching &amp; sessions)</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">ORM / Query</span>
+      <span class="cv-skill-val"
+        >Prisma, Knex.js, Sequelize, Raw SQL Optimization</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Cloud &amp; DevOps</span>
+      <span class="cv-skill-val"
+        >AWS Lambda, S3, CloudFront, Docker, CI/CD pipelines, VPS, Nginx</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Auth &amp; Security</span>
+      <span class="cv-skill-val"
+        >JWT, Bcrypt, Zod, OAuth2, HTTPS/TLS, PCI-compliant flows</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Integrations</span>
+      <span class="cv-skill-val"
+        >Stripe, PayPal (webhooks), NationBuilder, Multer, SendGrid</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Tools</span>
+      <span class="cv-skill-val"
+        >Git, GitHub, Postman, Jira, VS Code, Linux CLI</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Leadership</span>
+      <span class="cv-skill-val"
+        >System Architecture, Code Review, Agile/Scrum, Team Mentoring</span
+      >
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     PROFESSIONAL EXPERIENCE
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-experience">
+  <h2 class="cv-section-title" id="cv-experience">
+    <i class="fas fa-briefcase" aria-hidden="true"></i> Professional Experience
+  </h2>
+
+  
+  <div class="cv-job" itemscope itemtype="https://schema.org/OrganizationRole">
+    <div class="cv-job-header">
+      <span class="cv-job-title" itemprop="roleName">Senior Software Engineer</span>
+      <span class="cv-job-period">Aug 2025 – Present</span>
+    </div>
+    <div class="cv-job-meta">
+      <span class="cv-job-company" itemprop="name">Relevant Research</span>
+      
+      <span class="cv-job-location">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        Maryland, United States
+      </span>
+      
+    </div>
+    <p class="cv-job-desc">Act as the internal SME for AWS, architecting scalable serverless environments using AWS Lambda, S3, and CloudFront to optimize content delivery and reduce infrastructure costs. Engineering a mission-critical HR Management System (PERN Stack), defining system architecture and database normalization strategies using Prisma. Architected and optimized RESTful services in Node.js, implementing advanced caching strategies and middleware to support high-concurrency internal tools. Leading the development of accessible, high-performance UI systems with React.js, ensuring cross-browser compatibility and sub-2-second load times. Directed the technical integration of NationBuilder with custom-built static sites to drive large-scale digital campaign management and stakeholder outreach.</p>
+    
+    <div class="cv-tags" role="list" aria-label="Technologies used">
+      
+      <span class="cv-tag" role="listitem">AWS Lambda</span>
+      
+      <span class="cv-tag" role="listitem">S3</span>
+      
+      <span class="cv-tag" role="listitem">CloudFront</span>
+      
+      <span class="cv-tag" role="listitem">Node.js</span>
+      
+      <span class="cv-tag" role="listitem">React.js</span>
+      
+      <span class="cv-tag" role="listitem">PERN Stack</span>
+      
+      <span class="cv-tag" role="listitem">Prisma</span>
+      
+      <span class="cv-tag" role="listitem">NationBuilder</span>
+      
+      <span class="cv-tag" role="listitem">TypeScript</span>
+      
+    </div>
+    
+  </div>
+  
+  <div class="cv-job" itemscope itemtype="https://schema.org/OrganizationRole">
+    <div class="cv-job-header">
+      <span class="cv-job-title" itemprop="roleName">Software Engineer</span>
+      <span class="cv-job-period">Jul 2024 – Aug 2025</span>
+    </div>
+    <div class="cv-job-meta">
+      <span class="cv-job-company" itemprop="name">Relevant Research</span>
+      
+      <span class="cv-job-location">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        Maryland, United States
+      </span>
+      
+    </div>
+    <p class="cv-job-desc">Engineered a Data-as-a-Service (DaaS) platform for U.S. immigration datasets, utilizing React and D3.js to transform complex raw data into actionable visual insights. Designed and maintained PostgreSQL schemas for large-scale ICE analytics, optimizing complex SQL queries to support scalable, real-time data processing. Developed core backend services using the PERN stack, establishing the foundation for the company's HR management ecosystem.</p>
+    
+    <div class="cv-tags" role="list" aria-label="Technologies used">
+      
+      <span class="cv-tag" role="listitem">React</span>
+      
+      <span class="cv-tag" role="listitem">D3.js</span>
+      
+      <span class="cv-tag" role="listitem">PostgreSQL</span>
+      
+      <span class="cv-tag" role="listitem">Node.js</span>
+      
+      <span class="cv-tag" role="listitem">Express.js</span>
+      
+      <span class="cv-tag" role="listitem">PERN Stack</span>
+      
+    </div>
+    
+  </div>
+  
+  <div class="cv-job" itemscope itemtype="https://schema.org/OrganizationRole">
+    <div class="cv-job-header">
+      <span class="cv-job-title" itemprop="roleName">Software Engineer</span>
+      <span class="cv-job-period">Feb 2025 – Aug 2025</span>
+    </div>
+    <div class="cv-job-meta">
+      <span class="cv-job-company" itemprop="name">DanpheLink Pvt. Ltd.</span>
+      
+      <span class="cv-job-location">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        Kamalpokhari, Kathmandu, Nepal
+      </span>
+      
+    </div>
+    <p class="cv-job-desc">Directed the technical roadmap for cross-functional teams, reducing project delivery bottlenecks through improved workflow automation and internal communication. Modernized deployment infrastructure by containerizing applications with Docker, resulting in consistent development-to-production environments. Implemented automated CI/CD pipelines on VPS environments, reducing manual deployment errors by 40%. Mentored a team of junior developers, conducting code reviews and technical workshops that increased overall team velocity and code quality.</p>
+    
+    <div class="cv-tags" role="list" aria-label="Technologies used">
+      
+      <span class="cv-tag" role="listitem">Docker</span>
+      
+      <span class="cv-tag" role="listitem">CI/CD</span>
+      
+      <span class="cv-tag" role="listitem">VPS</span>
+      
+      <span class="cv-tag" role="listitem">Team Leadership</span>
+      
+      <span class="cv-tag" role="listitem">Agile</span>
+      
+    </div>
+    
+  </div>
+  
+  <div class="cv-job" itemscope itemtype="https://schema.org/OrganizationRole">
+    <div class="cv-job-header">
+      <span class="cv-job-title" itemprop="roleName">Software Engineer</span>
+      <span class="cv-job-period">Sep 2023 – Jun 2024</span>
+    </div>
+    <div class="cv-job-meta">
+      <span class="cv-job-company" itemprop="name">GreenByte Technologies</span>
+      
+      <span class="cv-job-location">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        Kathmandu, Nepal
+      </span>
+      
+    </div>
+    <p class="cv-job-desc">Spearheaded the development of a high-traffic eCommerce API (Eclat) using Node.js and Express, ensuring modularity and high availability. Engineered secure financial transaction workflows by integrating Stripe and PayPal SDKs, handling complex webhooks, and ensuring PCI-compliant payment processing. Implemented Redis for session management and data caching, significantly reducing database load and improving API response times. Leveraged Prisma ORM and Knex with MySQL to design complex relational schemas, optimizing query performance for inventory management and order tracking. Developed a robust multi-layered security system using JWT, Bcrypt, and Zod for strict schema validation.</p>
+    
+    <div class="cv-tags" role="list" aria-label="Technologies used">
+      
+      <span class="cv-tag" role="listitem">Node.js</span>
+      
+      <span class="cv-tag" role="listitem">Express.js</span>
+      
+      <span class="cv-tag" role="listitem">MySQL</span>
+      
+      <span class="cv-tag" role="listitem">Prisma</span>
+      
+      <span class="cv-tag" role="listitem">Redis</span>
+      
+      <span class="cv-tag" role="listitem">Stripe</span>
+      
+      <span class="cv-tag" role="listitem">PayPal</span>
+      
+      <span class="cv-tag" role="listitem">JWT</span>
+      
+      <span class="cv-tag" role="listitem">Bcrypt</span>
+      
+      <span class="cv-tag" role="listitem">Zod</span>
+      
+    </div>
+    
+  </div>
+  
+  <div class="cv-job" itemscope itemtype="https://schema.org/OrganizationRole">
+    <div class="cv-job-header">
+      <span class="cv-job-title" itemprop="roleName">Intern</span>
+      <span class="cv-job-period">Jun 2023 – Aug 2023</span>
+    </div>
+    <div class="cv-job-meta">
+      <span class="cv-job-company" itemprop="name">GreenByte Technologies</span>
+      
+      <span class="cv-job-location">
+        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+        Kathmandu, Nepal
+      </span>
+      
+    </div>
+    <p class="cv-job-desc">Contributed to the core RESTful API development for the Eclat platform, focusing on CRUD operations for product and user modules. Implemented Multer for efficient handling of multi-part form data, enabling seamless image uploads for product galleries. Assisted in managing database versioning and migrations using Prisma, ensuring consistency across development and staging environments. Explored the integration of D3.js for backend-driven data reporting, laying the groundwork for sales analytics dashboards.</p>
+    
+    <div class="cv-tags" role="list" aria-label="Technologies used">
+      
+      <span class="cv-tag" role="listitem">Node.js</span>
+      
+      <span class="cv-tag" role="listitem">Express.js</span>
+      
+      <span class="cv-tag" role="listitem">Multer</span>
+      
+      <span class="cv-tag" role="listitem">Prisma</span>
+      
+      <span class="cv-tag" role="listitem">D3.js</span>
+      
+      <span class="cv-tag" role="listitem">REST APIs</span>
+      
+    </div>
+    
+  </div>
+  
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     KEY PROJECTS
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-projects">
+  <h2 class="cv-section-title" id="cv-projects">
+    <i class="fas fa-rocket" aria-hidden="true"></i> Key Projects
+  </h2>
+  <div class="cv-projects-grid">
+     
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Detention Pregnancy Tracker - WRC</span
+        >
+        
+        <a
+          href="https://detentionpregnancytracker.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >detentionpregnancytracker.com/</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Developed for Women's Refugee Commission (WRC) in the US, this critical web application tracks and monitors pregnancy cases in detention centers, helping ensure proper care and support for detained pregnant women.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">React</span>
+        
+        <span class="cv-tag">Node.js</span>
+        
+        <span class="cv-tag">Healthcare</span>
+        
+        <span class="cv-tag">Social Impact</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Relevant Research Platform</span
+        >
+        
+        <a
+          href="https://relevant-research.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >relevant-research.com</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Contributed to the development and maintenance of Relevant Research's primary platform, implementing advanced research tools and data visualization features for academic research.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Full Stack</span>
+        
+        <span class="cv-tag">Research Tools</span>
+        
+        <span class="cv-tag">Data Visualization</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Michael Paarlberg Academic Portfolio</span
+        >
+        
+        <a
+          href="https://michaelpaarlberg.org/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >michaelpaarlberg.org/</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Designed and developed a professional portfolio website for Michael Paarlberg, featuring a clean, academic-focused design with publication management and content organization.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Web Design</span>
+        
+        <span class="cv-tag">Content Management</span>
+        
+        <span class="cv-tag">Academic</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Lory Rosenberg Legal</span
+        >
+        
+        <a
+          href="https://loryrosenberg.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >loryrosenberg.com/</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Created a professional website for immigration law expert Lory Rosenberg, integrating content management systems and legal resource organization.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Legal Tech</span>
+        
+        <span class="cv-tag">CMS</span>
+        
+        <span class="cv-tag">Professional Services</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >ImmProf Legal Blog Platform</span
+        >
+        
+        <a
+          href="https://immprof.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >immprof.com</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Developed a specialized blogging platform for immigration professionals, featuring advanced content management, user authentication, and resource sharing capabilities.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Blogging Platform</span>
+        
+        <span class="cv-tag">Legal Tech</span>
+        
+        <span class="cv-tag">Content Management</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Naima Nepal NGO Platform</span
+        >
+        
+        <a
+          href="https://naimanepal.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >naimanepal.org</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Developed the official website for Naima Nepal, incorporating modern design principles, donation management, and robust content management capabilities for this prominent non-profit organization.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Web Development</span>
+        
+        <span class="cv-tag">Non-Profit</span>
+        
+        <span class="cv-tag">Donation Management</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >DanpheLink Technology Corporate Site</span
+        >
+        
+        <a
+          href="https://danphelinktechnology.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >danphelinktechnology.com</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Created and maintained the corporate website for DanpheLink Technology, showcasing their services, portfolio, and technological expertise with a modern, professional design.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Corporate Website</span>
+        
+        <span class="cv-tag">Technology</span>
+        
+        <span class="cv-tag">UI/UX</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >DanpheLink Nepal Branch</span
+        >
+        
+        <a
+          href="https://danphelink.com.np"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >danphelink.com.np</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Developed the Nepal branch website for DanpheLink, featuring localized content and services while maintaining brand consistency and user experience.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Web Development</span>
+        
+        <span class="cv-tag">Localization</span>
+        
+        <span class="cv-tag">Corporate</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >Garuda News Portal</span
+        >
+        
+        <a
+          href="https://garuda.com.np"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >garuda.com.np</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Built and deployed the Garuda news portal, implementing advanced features like real-time updates, article management, and user engagement tools for seamless content delivery.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">News Portal</span>
+        
+        <span class="cv-tag">Content Management</span>
+        
+        <span class="cv-tag">Real-time Updates</span>
+        
+      </div>
+      
+    </div>
+    
+    <div
+      class="cv-project"
+      itemscope
+      itemtype="https://schema.org/SoftwareApplication"
+    >
+      <div class="cv-project-header">
+        <span class="cv-project-title" itemprop="name"
+          >D Production Media Platform</span
+        >
+        
+        <a
+          href="https://dproduction.com.np"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="cv-project-url"
+          itemprop="url"
+          >dproduction.com.np</a
+        >
+        
+      </div>
+      <p class="cv-project-desc" itemprop="description">
+        Designed and developed the D Production website, incorporating multimedia content management, portfolio showcase, and video streaming features for the production company.
+      </p>
+      
+      <div class="cv-tags">
+        
+        <span class="cv-tag">Media</span>
+        
+        <span class="cv-tag">Portfolio</span>
+        
+        <span class="cv-tag">Video Streaming</span>
+        
+      </div>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     EDUCATION
+     ── Update the details below if needed ──────────
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-education">
+  <h2 class="cv-section-title" id="cv-education">
+    <i class="fas fa-graduation-cap" aria-hidden="true"></i> Education
+  </h2>
+  <div
+    class="cv-edu-item"
+    itemscope
+    itemtype="https://schema.org/EducationalOrganization"
+  >
+    <div>
+      <div class="cv-edu-degree">
+        Bachelor of Science in Computer Science &amp; Information Technology
+        (BSc CSIT)
+      </div>
+      <div class="cv-edu-school" itemprop="name">
+        Tribhuvan University &mdash; Nepal
+      </div>
+    </div>
+    <div class="cv-edu-period">2019 &ndash; 2023</div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+     ADDITIONAL INFORMATION
+════════════════════════════════════════════════════ -->
+<section class="cv-section" aria-labelledby="cv-additional">
+  <h2 class="cv-section-title" id="cv-additional">
+    <i class="fas fa-info-circle" aria-hidden="true"></i> Additional Information
+  </h2>
+  <div class="cv-additional-grid">
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Languages</span>
+      <span class="cv-skill-val">English (Professional), Nepali (Native)</span>
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Work Auth</span>
+      <span class="cv-skill-val"
+        >Nepal Citizen &middot; Open to work visa sponsorship</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Availability</span>
+      <span class="cv-skill-val"
+        >Immediate &middot; Full-time &middot; Remote Worldwide</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Time Zone</span>
+      <span class="cv-skill-val"
+        >NPT (UTC+5:45) &middot; Flexible overlap with US/EU teams</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Methodologies</span>
+      <span class="cv-skill-val"
+        >Agile / Scrum, Git Flow, TDD, Code Review Culture</span
+      >
+    </div>
+    <div class="cv-skill-row">
+      <span class="cv-skill-cat">Interests</span>
+      <span class="cv-skill-val"
+        >Open Source, System Design, Cloud Architecture</span
+      >
+    </div>
+  </div>
+</section>
+
+      </article>
+    </main>
+  </body>
+</html>

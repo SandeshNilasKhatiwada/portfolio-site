@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,132 +6,169 @@
 
     <!-- Primary Meta Tags -->
     <title>
-      Sandesh Nilas Khatiwada - Full Stack Developer | Web & Mobile Development
-      Expert
+      {% if page.title %}{{ page.title }} | {% endif %}Sandesh Nilas Khatiwada —
+      Senior Full Stack Engineer | PERN &amp; MERN Expert
     </title>
     <meta
       name="title"
-      content="Sandesh Nilas Khatiwada - Full Stack Developer | Web & Mobile Development Expert"
+      content="Sandesh Nilas Khatiwada — Senior Full Stack Engineer | PERN & MERN Expert"
     />
     <meta
       name="description"
-      content="Expert Full Stack Developer specializing in web and mobile development. Experienced in React, Node.js, Flutter, and modern web technologies. View my portfolio of international projects."
+      content="{% if page.description %}{{ page.description }}{% else %}Sandesh Nilas Khatiwada is a Senior Full Stack Engineer specializing in PERN & MERN stacks, AWS serverless architecture, Docker, CI/CD, and technical leadership. Based in Kathmandu, Nepal — available for global remote work.{% endif %}"
     />
     <meta
       name="keywords"
-      content="full stack developer, web developer, software engineer, frontend developer, backend developer, React developer, Node.js developer, Nepal developer, international projects, mobile app developer"
+      content="Sandesh Nilas Khatiwada, Senior Full Stack Engineer, PERN stack developer, MERN stack developer, Node.js developer Nepal, React developer Nepal, AWS Lambda developer, PostgreSQL expert, MongoDB developer, Docker CI/CD, TypeScript developer, remote software engineer Nepal, web application architect, full stack developer Kathmandu"
     />
     <meta name="author" content="Sandesh Nilas Khatiwada" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="{{ site.url }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
     <meta
       property="og:title"
-      content="Sandesh Nilas Khatiwada - Full Stack Developer | Web & Mobile Development Expert"
+      content="Sandesh Nilas Khatiwada — Senior Full Stack Engineer | PERN & MERN Expert"
     />
     <meta
       property="og:description"
-      content="Expert Full Stack Developer specializing in web and mobile development. Experienced in React, Node.js, Flutter, and modern web technologies. View my portfolio of international projects."
+      content="Senior Full Stack Engineer specializing in PERN & MERN stacks, AWS serverless, Docker, CI/CD. 3+ years building scalable web systems for US and global clients."
     />
     <meta
       property="og:image"
       content="{{ '/assets/images/profile.jpeg' | absolute_url }}"
     />
+    <meta property="og:site_name" content="Sandesh Nilas Khatiwada Portfolio" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="{{ site.url }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="{{ site.url }}{{ page.url }}" />
     <meta
-      property="twitter:title"
-      content="Sandesh Nilas Khatiwada - Full Stack Developer | Web & Mobile Development Expert"
+      name="twitter:title"
+      content="Sandesh Nilas Khatiwada — Senior Full Stack Engineer | PERN & MERN Expert"
     />
     <meta
-      property="twitter:description"
-      content="Expert Full Stack Developer specializing in web and mobile development. Experienced in React, Node.js, Flutter, and modern web technologies. View my portfolio of international projects."
+      name="twitter:description"
+      content="Senior Full Stack Engineer specializing in PERN & MERN stacks, AWS serverless, Docker, CI/CD. 3+ years building scalable web systems for US and global clients."
     />
     <meta
-      property="twitter:image"
+      name="twitter:image"
       content="{{ '/assets/images/profile.jpeg' | absolute_url }}"
     />
 
     <!-- Technical Meta Tags -->
-    <meta name="robots" content="index, follow" />
+    <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
     <meta name="googlebot" content="index, follow" />
     <meta name="theme-color" content="#FF7A00" />
-    <link rel="canonical" href="{{ site.url }}{{ page.url }}" <!-- Fonts -- />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+    <!-- Google Fonts: Inter + Plus Jakarta Sans -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500;700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
       rel="stylesheet"
     />
 
     <!-- CSS -->
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}" />
 
-    <!-- Font Awesome for icons -->
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
     />
   </head>
   <body>
     {% include header.html %}
 
-    <main>{{ content }}</main>
+    <main id="main-content">{{ content }}</main>
 
     {% include footer.html %}
 
-    <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 
-    <!-- Structured Data for SEO -->
+    <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Sandesh Nilas Khatiwada",
-        "jobTitle": "Full Stack Developer",
-        "url": "{{ site.url }}",
-        "image": "{{ '/assets/images/profile.jpeg' | absolute_url }}",
-        "sameAs": [
-          "https://www.linkedin.com/in/sandesh-nilas-khatiwada-9b503b280",
-          "https://github.com/SandeshNilasKhatiwada"
-        ],
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Relevant Research"
-        },
-        "knowsAbout": [
-          "Full Stack Development",
-          "Web Development",
-          "Mobile App Development",
-          "React",
-          "Node.js",
-          "Flutter",
-          "Frontend Development",
-          "Backend Development",
-          "Database Design",
-          "API Development"
-        ],
-        "hasOccupation": {
-          "@type": "Occupation",
-          "name": "Full Stack Developer",
-          "skills": [
-            "React.js",
-            "Node.js",
-            "Flutter",
-            "JavaScript",
-            "Python",
-            "Database Management",
-            "RESTful APIs",
-            "Mobile Development",
-            "Web Development",
-            "UI/UX Design"
-          ]
-        }
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "{{ site.url }}/#person",
+            "name": "Sandesh Nilas Khatiwada",
+            "jobTitle": "Senior Full Stack Engineer",
+            "description": "Senior Full Stack Engineer specializing in PERN & MERN stacks, AWS serverless architecture, Docker, CI/CD pipelines, and technical leadership.",
+            "url": "{{ site.url }}",
+            "email": "ksandresh1@gmail.com",
+            "image": "{{ '/assets/images/profile.jpeg' | absolute_url }}",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Kathmandu",
+              "addressRegion": "Bagmati",
+              "addressCountry": "NP"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/sandeshnilas-khatiwada-9b503b280",
+              "https://github.com/SandeshNilasKhatiwada",
+              "https://www.sandeshnilas.com.np"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Relevant Research",
+              "url": "https://relevant-research.com"
+            },
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Westcliff University"
+              },
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Coventry University"
+              }
+            ],
+            "knowsAbout": [
+              "Node.js",
+              "React.js",
+              "Next.js",
+              "TypeScript",
+              "PostgreSQL",
+              "MongoDB",
+              "Docker",
+              "AWS Lambda",
+              "AWS S3",
+              "CloudFront",
+              "CI/CD",
+              "Prisma ORM",
+              "Redis",
+              "Express.js",
+              "PERN Stack",
+              "MERN Stack",
+              "REST APIs",
+              "D3.js",
+              "Full Stack Development"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "{{ site.url }}/#website",
+            "url": "{{ site.url }}",
+            "name": "Sandesh Nilas Khatiwada — Portfolio",
+            "description": "Portfolio of Sandesh Nilas Khatiwada, Senior Full Stack Engineer based in Kathmandu, Nepal.",
+            "author": { "@id": "{{ site.url }}/#person" }
+          }
+        ]
       }
     </script>
   </body>

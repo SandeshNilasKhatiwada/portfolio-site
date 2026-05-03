@@ -1,31 +1,37 @@
-<section class="experience" id="experience">
+<section class="experience" id="experience" aria-labelledby="experience-title">
   <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">My Work Experience</h2>
+    <div class="section-header" data-reveal>
+      <span class="section-label">Career Journey</span>
+      <h2 class="section-title" id="experience-title">Work Experience</h2>
+      <p class="section-subtitle">
+        3+ years building scalable systems across the globe
+      </p>
     </div>
 
     <div class="timeline">
       {% for job in site.data.experience %}
       <div
         class="timeline-item"
-        data-aos="fade-up"
-        data-aos-delay="{{ forloop.index0 | times: 200 }}"
+        data-reveal
+        data-delay="{{ forloop.index0 | times: 100 }}"
       >
-        <div class="timeline-dot"></div>
+        <div class="timeline-dot" aria-hidden="true"></div>
         <div class="timeline-content">
-          <h3 class="job-title">{{ job.title }}</h3>
-          <h4 class="company">{{ job.company }}</h4>
-          <span class="period">{{ job.period }}</span>
+          <div class="timeline-header">
+            <h3 class="job-title">{{ job.title }}</h3>
+            <span class="period">{{ job.period }}</span>
+          </div>
+          <div class="company">{{ job.company }}</div>
           {% if job.location %}
           <div class="job-location">
-            <i class="fas fa-map-marker-alt"></i>
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
             <span>{{ job.location }}</span>
           </div>
           {% endif %}
           <p class="job-description">{{ job.description }}</p>
           {% if job.skills %}
           <div class="job-skills">
-            <h5>Technologies Used:</h5>
+            <h5>Technologies</h5>
             <div class="skills-tags">
               {% for skill in job.skills %}
               <span class="skill-tag">{{ skill }}</span>

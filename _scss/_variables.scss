@@ -1,29 +1,71 @@
-// Variables
+// ============================================
+// Design Tokens — Dark Theme
+// ============================================
 :root {
-  --primary-color: #FF7A00;
-  --secondary-color: #0A0A0A;
-  --white-color: #FFFFFF;
-  --gray-color: #F5F5F5;
-  --dark-gray: #333333;
-  --light-gray: #CCCCCC;
-  
+  // Backgrounds
+  --bg-primary:    #080C18;
+  --bg-secondary:  #0D1323;
+  --bg-card:       #111827;
+  --bg-card-hover: #161F35;
+  --bg-input:      #1A2340;
+
+  // Brand Accent
+  --accent:        #FF7A00;
+  --accent-light:  #FF9D45;
+  --accent-dark:   #CC6200;
+  --accent-dim:    rgba(255, 122, 0, 0.12);
+  --accent-glow:   0 0 25px rgba(255, 122, 0, 0.3);
+  --accent-border: rgba(255, 122, 0, 0.35);
+
+  // Text
+  --text-primary:   #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted:     #7B8FA8;
+
+  // Borders & Dividers
+  --border:       rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(255, 122, 0, 0.4);
+
+  // Legacy aliases (keep for backwards compat with any remaining refs)
+  --primary-color:  #FF7A00;
+  --secondary-color: #080C18;
+  --white-color:    #F1F5F9;
+  --gray-color:     #111827;
+  --dark-gray:      #94A3B8;
+  --light-gray:     #334155;
+
   // Typography
-  --font-heading: 'Playfair Display', serif;
-  --font-body: 'Helvetica Neue', sans-serif;
-  --font-accent: 'Helvetica Neue', sans-serif;
-  
-  // Spacing
-  --section-padding: 80px 0;
-  --container-padding: 0 20px;
-  --border-radius: 12px;
-  
-  // Breakpoints
-  --mobile: 768px;
-  --tablet: 1024px;
-  --desktop: 1200px;
+  --font-heading: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body:    'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  // Spacing & Layout
+  --section-padding:   110px 0;
+  --container-padding: 0 24px;
+  --border-radius:     14px;
+  --border-radius-sm:  8px;
+  --border-radius-lg:  24px;
+
+  // Shadows
+  --shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md:   0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg:   0 20px 60px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 40px rgba(255, 122, 0, 0.18);
+
+  // Transitions
+  --transition-fast:   all 0.2s ease;
+  --transition-base:   all 0.3s ease;
+  --transition-slow:   all 0.5s ease;
+
+  // Breakpoints (used in media queries, not var())
+  --mobile:  768px;
+  --tablet:  1024px;
+  --desktop: 1280px;
 }
 
-// Mixins
+// ============================================
+// SCSS Mixins
+// ============================================
 @mixin flex-center {
   display: flex;
   align-items: center;
@@ -41,38 +83,90 @@
 }
 
 @mixin card-shadow {
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+@mixin glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(10px);
 }
 
 @mixin button-style {
-  display: inline-block;
-  padding: 12px 30px;
-  border-radius: var(--border-radius);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 12px 28px;
+  border-radius: var(--border-radius-sm);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
+  font-size: 0.95rem;
   text-align: center;
   @include transition();
   cursor: pointer;
   border: none;
+  white-space: nowrap;
 }
 
-// Animation keyframes
+@mixin section-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+// ============================================
+// Keyframe Animations
+// ============================================
 @keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 
 @keyframes float {
-  0%, 100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%       { transform: translateY(-14px) rotate(2deg); }
+}
+
+@keyframes floatBadge {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes pulse-ring {
+  0%   { transform: scale(1);   opacity: 0.6; }
+  100% { transform: scale(1.4); opacity: 0; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes gradient-shift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes skill-fill {
+  from { width: 0; }
+}
+
+@keyframes spin-slow {
+  to { transform: rotate(360deg); }
 }

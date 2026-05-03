@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ page.title | default: "CV — Sandesh Nilas Khatiwada" }}</title>
+    <meta
+      name="description"
+      content="{{ page.description | default: 'Senior Full Stack Engineer CV — PERN, MERN, AWS, Docker, TypeScript.' }}"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      :root {
+        --accent: #e86500;
+        --text: #1a1a2e;
+        --muted: #555566;
+        --border: #e0e0e8;
+        --tag-bg: #eef1fb;
+        --tag-txt: #2a3a6e;
+        --tag-bdr: #c5cff0;
+        --page-bg: #f0f2f5;
+        --white: #ffffff;
+      }
+
+      body {
+        font-family: "Inter", Arial, Helvetica, sans-serif;
+        font-size: 10pt;
+        line-height: 1.55;
+        color: var(--text);
+        background: var(--page-bg);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      /* ── Controls bar (screen only) ─────────────── */
+      .cv-controls {
+        position: sticky;
+        top: 0;
+        z-index: 200;
+        background: #12172b;
+        padding: 10px 24px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
+      }
+      .cv-controls-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .cv-back {
+        color: #94a3b8;
+        text-decoration: none;
+        font-size: 0.82rem;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        transition: color 0.18s;
+      }
+      .cv-back:hover {
+        color: #fff;
+      }
+      .cv-controls-right {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .cv-label {
+        font-size: 0.78rem;
+        color: #64748b;
+      }
+      .cv-print-btn {
+        background: var(--accent);
+        color: #fff;
+        border: none;
+        padding: 8px 22px;
+        border-radius: 6px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition:
+          background 0.18s,
+          transform 0.14s,
+          box-shadow 0.18s;
+        box-shadow: 0 2px 8px rgba(232, 101, 0, 0.35);
+      }
+      .cv-print-btn:hover {
+        background: #cc5800;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 14px rgba(232, 101, 0, 0.45);
+      }
+      .cv-print-btn:active {
+        transform: none;
+      }
+
+      /* ── Wrapper ────────────────────────────────── */
+      .cv-wrapper {
+        padding: 28px 16px 72px;
+        min-height: calc(100vh - 52px);
+      }
+
+      /* ── Document card ──────────────────────────── */
+      .cv-document {
+        background: var(--white);
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 48px 56px;
+        box-shadow: 0 4px 28px rgba(0, 0, 0, 0.1);
+        border-radius: 4px;
+        border-top: 4px solid var(--accent);
+      }
+
+      /* ── CV Header ──────────────────────────────── */
+      .cv-header {
+        border-bottom: 1.5px solid var(--border);
+        padding-bottom: 18px;
+        margin-bottom: 26px;
+      }
+      .cv-name {
+        font-size: 26pt;
+        font-weight: 700;
+        letter-spacing: -0.4px;
+        line-height: 1.1;
+        color: var(--text);
+      }
+      .cv-headline {
+        font-size: 12.5pt;
+        font-weight: 500;
+        color: var(--accent);
+        margin: 5px 0 14px;
+      }
+      .cv-contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+        font-size: 9pt;
+        color: var(--muted);
+      }
+      .cv-contact-row span {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .cv-contact-row i {
+        color: var(--accent);
+      }
+      .cv-contact-row a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .cv-contact-row a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+
+      /* ── Sections ───────────────────────────────── */
+      .cv-section {
+        margin-bottom: 22px;
+      }
+      .cv-section-title {
+        font-size: 8.5pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--text);
+        padding-bottom: 5px;
+        margin-bottom: 12px;
+        border-bottom: 2px solid var(--accent);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .cv-section-title i {
+        color: var(--accent);
+        font-size: 9pt;
+      }
+
+      /* ── Summary ────────────────────────────────── */
+      .cv-summary {
+        font-size: 9.5pt;
+        line-height: 1.7;
+        color: #333;
+      }
+
+      /* ── Skills grid ────────────────────────────── */
+      .cv-skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px 28px;
+      }
+      .cv-skill-row {
+        display: flex;
+        gap: 8px;
+        font-size: 9pt;
+        line-height: 1.45;
+      }
+      .cv-skill-cat {
+        font-weight: 600;
+        color: var(--text);
+        min-width: 118px;
+        flex-shrink: 0;
+      }
+      .cv-skill-val {
+        color: var(--muted);
+      }
+
+      /* ── Experience ─────────────────────────────── */
+      .cv-job {
+        margin-bottom: 18px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid #f0f0f4;
+        page-break-inside: avoid;
+      }
+      .cv-job:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+      .cv-job-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 2px;
+      }
+      .cv-job-title {
+        font-size: 11pt;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .cv-job-period {
+        font-size: 9pt;
+        color: var(--muted);
+        font-weight: 500;
+        white-space: nowrap;
+        background: #f5f5fb;
+        border: 1px solid var(--border);
+        padding: 2px 8px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+      .cv-job-meta {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 7px;
+        flex-wrap: wrap;
+      }
+      .cv-job-company {
+        font-size: 10pt;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .cv-job-location {
+        font-size: 8.5pt;
+        color: var(--muted);
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .cv-job-desc {
+        font-size: 9.5pt;
+        color: #333;
+        line-height: 1.65;
+        margin-bottom: 8px;
+      }
+      .cv-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .cv-tag {
+        background: var(--tag-bg);
+        color: var(--tag-txt);
+        border: 1px solid var(--tag-bdr);
+        padding: 2px 8px;
+        border-radius: 3px;
+        font-size: 8pt;
+        font-weight: 500;
+      }
+
+      /* ── Projects ───────────────────────────────── */
+      .cv-projects-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 24px;
+      }
+      .cv-project {
+        page-break-inside: avoid;
+      }
+      .cv-project-header {
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 3px;
+      }
+      .cv-project-title {
+        font-size: 10pt;
+        font-weight: 700;
+        color: var(--text);
+      }
+      .cv-project-url {
+        font-size: 8pt;
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .cv-project-url:hover {
+        text-decoration: underline;
+      }
+      .cv-project-desc {
+        font-size: 8.5pt;
+        color: var(--muted);
+        line-height: 1.55;
+        margin-bottom: 5px;
+      }
+
+      /* ── Education ──────────────────────────────── */
+      .cv-edu-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 12px;
+      }
+      .cv-edu-degree {
+        font-size: 10.5pt;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 2px;
+      }
+      .cv-edu-school {
+        font-size: 9.5pt;
+        font-weight: 500;
+        color: var(--accent);
+      }
+      .cv-edu-period {
+        font-size: 9pt;
+        color: var(--muted);
+        white-space: nowrap;
+        background: #f5f5fb;
+        border: 1px solid var(--border);
+        padding: 2px 8px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+
+      /* ── Additional ─────────────────────────────── */
+      .cv-additional-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 6px 20px;
+      }
+
+      /* ── Print ──────────────────────────────────── */
+      @media print {
+        @page {
+          size: A4;
+          margin: 14mm 18mm;
+        }
+        body {
+          background: white !important;
+          font-size: 9pt;
+        }
+        .cv-controls {
+          display: none !important;
+        }
+        .cv-wrapper {
+          padding: 0 !important;
+        }
+        .cv-document {
+          box-shadow: none !important;
+          border-radius: 0 !important;
+          border-top: 3px solid var(--accent) !important;
+          padding: 0 !important;
+          max-width: 100% !important;
+        }
+        .cv-job-period,
+        .cv-edu-period {
+          background: transparent !important;
+          border-color: #ccc !important;
+        }
+        .cv-tag {
+          background: transparent !important;
+          border-color: #bbb !important;
+        }
+        a {
+          text-decoration: none !important;
+        }
+        .cv-projects-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .cv-additional-grid {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+
+      /* ── Mobile ─────────────────────────────────── */
+      @media (max-width: 640px) {
+        .cv-document {
+          padding: 24px 18px;
+        }
+        .cv-name {
+          font-size: 18pt;
+        }
+        .cv-skills-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-projects-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-additional-grid {
+          grid-template-columns: 1fr;
+        }
+        .cv-job-header {
+          flex-direction: column;
+          gap: 4px;
+        }
+        .cv-edu-item {
+          flex-direction: column;
+          gap: 4px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Controls: visible on screen, hidden on print -->
+    <div class="cv-controls">
+      <div class="cv-controls-inner">
+        <a href="{{ '/' | relative_url }}" class="cv-back">
+          <i class="fas fa-arrow-left"></i> Back to Portfolio
+        </a>
+        <div class="cv-controls-right">
+          <span class="cv-label"
+            >Open in browser &rarr; print &rarr; Save as PDF</span
+          >
+          <button
+            onclick="window.print()"
+            class="cv-print-btn"
+            aria-label="Download CV as PDF"
+          >
+            <i class="fas fa-file-pdf"></i> Download PDF
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- CV Document -->
+    <main class="cv-wrapper" role="main">
+      <article
+        class="cv-document"
+        itemscope
+        itemtype="https://schema.org/Person"
+      >
+        {{ content }}
+      </article>
+    </main>
+  </body>
+</html>

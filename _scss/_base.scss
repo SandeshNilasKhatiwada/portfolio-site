@@ -1,5 +1,7 @@
-// Reset and base styles
-* {
+// ============================================
+// Reset & Base Styles — Dark Theme
+// ============================================
+*, *::before, *::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -7,117 +9,249 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 16px;
 }
 
 body {
   font-family: var(--font-body);
-  line-height: 1.6;
-  color: var(--secondary-color);
-  background-color: var(--white-color);
+  line-height: 1.65;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
+// ============================================
 // Container
+// ============================================
 .container {
-  max-width: var(--desktop);
+  max-width: 1280px;
   margin: 0 auto;
   padding: var(--container-padding);
 }
 
+.container-fluid {
+  width: 100%;
+  padding: var(--container-padding);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+// ============================================
 // Typography
+// ============================================
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 700;
   line-height: 1.2;
+  color: var(--text-primary);
   margin-bottom: 1rem;
 }
 
-h1 {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-}
-
-h2 {
-  font-size: clamp(2rem, 4vw, 3rem);
-}
-
-h3 {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-}
+h1 { font-size: clamp(2.6rem, 5.5vw, 4.2rem); }
+h2 { font-size: clamp(2rem,   4vw,   3rem); }
+h3 { font-size: clamp(1.3rem, 2.5vw, 1.7rem); }
 
 p {
   margin-bottom: 1rem;
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   line-height: 1.8;
+  color: var(--text-secondary);
 }
 
+a {
+  color: var(--accent);
+  text-decoration: none;
+  @include transition();
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// ============================================
 // Buttons
+// ============================================
 .btn {
   @include button-style;
-  
+
   &.btn-primary {
-    background-color: var(--primary-color);
-    color: var(--white-color);
-    
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: #fff;
+    box-shadow: 0 4px 20px rgba(255, 122, 0, 0.35);
+
     &:hover {
-      background-color: #e06a00;
-      transform: translateY(-2px);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(255, 122, 0, 0.5);
+      background: linear-gradient(135deg, var(--accent-light), var(--accent));
     }
   }
-  
-  &.btn-secondary {
-    background-color: transparent;
-    color: var(--primary-color);
-    border: 2px solid var(--primary-color);
-    
+
+  &.btn-outline {
+    background: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent-border);
+
     &:hover {
-      background-color: var(--primary-color);
-      color: var(--white-color);
+      background: var(--accent-dim);
+      border-color: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: 0 4px 20px rgba(255, 122, 0, 0.2);
     }
+  }
+
+  &.btn-ghost {
+    background: var(--bg-card);
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+
+    &:hover {
+      color: var(--text-primary);
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+    }
+  }
+
+  &.btn-secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 1.5px solid var(--accent-border);
+
+    &:hover {
+      background: var(--accent-dim);
+      transform: translateY(-3px);
+    }
+  }
+
+  &.btn-sm {
+    padding: 8px 18px;
+    font-size: 0.85rem;
   }
 }
 
-// Section styling
+// ============================================
+// Section Base
+// ============================================
 section {
   padding: var(--section-padding);
-  
-  &:nth-child(even) {
-    background-color: var(--gray-color);
-  }
+  position: relative;
+}
+
+.section-label {
+  @include section-label;
 }
 
 .section-header {
   text-align: center;
   margin-bottom: 4rem;
+
+  .section-label { justify-content: center; display: flex; }
 }
 
 .section-title {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
   position: relative;
   display: inline-block;
-  
+
   &::after {
     content: '';
     position: absolute;
-    bottom: -10px;
+    bottom: -12px;
     left: 50%;
     transform: translateX(-50%);
-    width: 60px;
+    width: 50px;
     height: 3px;
-    background-color: var(--primary-color);
+    background: linear-gradient(90deg, var(--accent), transparent);
+    border-radius: 2px;
   }
 }
 
-// Highlight text
+.section-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-top: 1.2rem;
+}
+
+// ============================================
+// Scroll Reveal (data-reveal)
+// ============================================
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+
+  &.revealed {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+[data-reveal][data-delay="100"] { transition-delay: 0.1s; }
+[data-reveal][data-delay="200"] { transition-delay: 0.2s; }
+[data-reveal][data-delay="300"] { transition-delay: 0.3s; }
+[data-reveal][data-delay="400"] { transition-delay: 0.4s; }
+
+// ============================================
+// Gradient Text
+// ============================================
+.gradient-text {
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// ============================================
+// Skill Tags
+// ============================================
+.skill-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  background: var(--accent-dim);
+  color: var(--accent-light);
+  border: 1px solid rgba(255, 122, 0, 0.2);
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+// ============================================
+// Highlight
+// ============================================
 .highlight {
-  color: var(--primary-color);
-  font-style: italic;
+  color: var(--accent);
 }
 
-// Responsive utilities
+// ============================================
+// Utility
+// ============================================
+.text-center { text-align: center; }
+.text-muted   { color: var(--text-muted); }
+
+// ============================================
+// Responsive Breakpoints
+// ============================================
 @media (max-width: 768px) {
-  .container {
-    padding: 0 15px;
+  .container, .container-fluid {
+    padding: 0 18px;
   }
-  
+
   section {
-    padding: 60px 0;
+    padding: 70px 0;
   }
 }

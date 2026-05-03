@@ -2,14 +2,16 @@
 title: "Sandesh Nilas Khatiwada"
 description: "Full-stack developer building scalable, modern, and elegant digital solutions."
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site
+url: "https://www.sandeshnilas.com.np" # the base hostname & protocol for your site
 
 # Author information
 author:
   name: "Sandesh Nilas Khatiwada"
-  email: "sandeshnilaskhatiwada@gmail.com"
-  linkedin: "https://linkedin.com/in/sandesh-nilas-khatiwada"
-  github: "https://github.com/sandesh-nilas"
+  title: "Senior Full Stack Engineer"
+  email: "ksandresh1@gmail.com"
+  linkedin: "https://www.linkedin.com/in/sandeshnilas-khatiwada-9b503b280"
+  github: "https://github.com/SandeshNilasKhatiwada"
+  location: "Kathmandu, Bagmati, Nepal"
 
 # Build settings
 markdown: kramdown

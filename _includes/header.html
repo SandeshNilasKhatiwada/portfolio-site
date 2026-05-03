@@ -1,34 +1,58 @@
-<header class="header" id="header">
-  <nav class="navbar">
+<header class="header" id="header" role="banner">
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">SANDESH NILAS</a>
+      <a
+        href="#home"
+        class="nav-logo"
+        aria-label="Sandesh Nilas Khatiwada — Home"
+      >
+        SNK<span>.</span>
+      </a>
 
-      <ul class="nav-menu" id="nav-menu">
-        <li class="nav-item">
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li class="nav-item" role="listitem">
           <a href="#home" class="nav-link active">Home</a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item" role="listitem">
           <a href="#about" class="nav-link">About</a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item" role="listitem">
           <a href="#services" class="nav-link">Services</a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item" role="listitem">
           <a href="#experience" class="nav-link">Experience</a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item" role="listitem">
           <a href="#portfolio" class="nav-link">Portfolio</a>
         </li>
-        <li class="nav-item">
+        <li class="nav-item" role="listitem">
           <a href="#contact" class="nav-link">Contact</a>
+        </li>
+        <li class="nav-item" role="listitem">
+          <a
+            href="https://www.linkedin.com/in/sandesh-nilas-khatiwada-9b503b280/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav-cta"
+            aria-label="View LinkedIn Profile (opens in new tab)"
+          >
+            <i class="fab fa-linkedin" aria-hidden="true"></i> Let's Connect
+          </a>
         </li>
       </ul>
 
-      <div class="nav-toggle" id="nav-toggle">
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
-      </div>
+      </button>
     </div>
   </nav>
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
 </header>

@@ -1,50 +1,108 @@
-<section class="contact" id="contact">
+<section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="container">
-    <div class="section-header">
-      <h2 class="section-title">Get In Touch</h2>
+    <div class="section-header" data-reveal>
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title" id="contact-title">Let's Work Together</h2>
+      <p class="section-subtitle">Open to remote opportunities worldwide</p>
     </div>
 
-    <div class="contact-content">
-      <div class="contact-info">
-        <div class="contact-text">
-          <h3>Interested in working together?</h3>
-          <p>
-            Feel free to reach out to me directly via email or connect with me
-            on social media.
-          </p>
-        </div>
+    <div class="contact-inner" data-reveal data-delay="200">
+      <div class="contact-intro">
+        <h3>Interested in working together?</h3>
+        <p>
+          Whether you need a senior engineer to lead your tech stack, build
+          scalable APIs, or architect cloud infrastructure — let's connect and
+          make it happen.
+        </p>
+      </div>
 
-        <div class="contact-item">
-          <i class="fas fa-envelope"></i>
-          <div>
-            <h4>Email Me</h4>
-            <a
-              href="mailto:sandeshnilaskhatiwada@gmail.com"
-              class="btn btn-primary"
-            >
-              <i class="fas fa-envelope"></i> Send Email
-            </a>
+      <div class="contact-cards">
+        <a
+          href="mailto:ksandresh1@gmail.com"
+          class="contact-card"
+          aria-label="Send email to ksandresh1@gmail.com"
+        >
+          <div class="contact-card-icon">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-card-type">Email</div>
+            <div class="contact-card-label">ksandresh1@gmail.com</div>
+          </div>
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/sandeshnilas-khatiwada-9b503b280"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+          aria-label="View LinkedIn Profile (opens in new tab)"
+        >
+          <div class="contact-card-icon">
+            <i class="fab fa-linkedin" aria-hidden="true"></i>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-card-type">LinkedIn</div>
+            <div class="contact-card-label">sandeshnilas-khatiwada</div>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/SandeshNilasKhatiwada"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-card"
+          aria-label="View GitHub Profile (opens in new tab)"
+        >
+          <div class="contact-card-icon">
+            <i class="fab fa-github" aria-hidden="true"></i>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-card-type">GitHub</div>
+            <div class="contact-card-label">SandeshNilasKhatiwada</div>
+          </div>
+        </a>
+
+        <div class="contact-card" style="cursor: default">
+          <div class="contact-card-icon">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          </div>
+          <div class="contact-card-body">
+            <div class="contact-card-type">Location</div>
+            <div class="contact-card-label">Kathmandu, Nepal · Remote</div>
           </div>
         </div>
+      </div>
 
-        <div class="social-links">
-          <a
-            href="https://www.linkedin.com/in/sandesh-nilas-khatiwada-9b503b280"
-            target="_blank"
-            class="social-link"
-            title="LinkedIn Profile"
-          >
-            <i class="fab fa-linkedin"></i>
-          </a>
-          <a
-            href="https://github.com/SandeshNilasKhatiwada"
-            target="_blank"
-            class="social-link"
-            title="GitHub Profile"
-          >
-            <i class="fab fa-github"></i>
-          </a>
-        </div>
+      <div class="contact-social" role="list" aria-label="Social media links">
+        <a
+          href="https://www.linkedin.com/in/sandeshnilas-khatiwada-9b503b280"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          role="listitem"
+          aria-label="LinkedIn (opens in new tab)"
+        >
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a
+          href="https://github.com/SandeshNilasKhatiwada"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-link"
+          role="listitem"
+          aria-label="GitHub (opens in new tab)"
+        >
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a
+          href="mailto:ksandresh1@gmail.com"
+          class="social-link"
+          role="listitem"
+          aria-label="Email"
+        >
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
       </div>
     </div>
   </div>

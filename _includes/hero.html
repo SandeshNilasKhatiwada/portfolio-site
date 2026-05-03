@@ -1,28 +1,109 @@
-<section class="hero" id="home">
+<section class="hero" id="home" aria-label="Introduction">
+  <canvas
+    id="particles-canvas"
+    class="particles-canvas"
+    aria-hidden="true"
+  ></canvas>
+
   <div class="hero-container">
     <div class="hero-content">
-      <div class="hero-text">
+      <!-- Left: Text -->
+      <div class="hero-text" data-reveal>
+        <div class="hero-badge" role="status" aria-label="Currently available">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Available for opportunities
+        </div>
+
         <h1 class="hero-title">
-          I'm <span class="highlight">Sandesh Nilas Khatiwada</span>,<br />
-          Full-Stack Developer
+          Hi, I'm <span class="gradient-text">Sandesh Nilas</span>
         </h1>
+
+        <div class="hero-role-line" aria-live="polite">
+          <span
+            id="typed-role"
+            class="typed-role"
+            aria-label="Senior Full Stack Engineer"
+          ></span
+          ><span class="typed-cursor" aria-hidden="true">|</span>
+        </div>
+
         <p class="hero-subtitle">
-          Building scalable, modern, and elegant digital solutions.
+          Senior Full Stack Engineer building high-performance, scalable web
+          systems. Expert in PERN &amp; MERN stacks, AWS serverless
+          architecture, and technical leadership.
         </p>
+
         <div class="hero-buttons">
-          <a href="#portfolio" class="btn btn-primary">Portfolio</a>
-          <a href="#contact" class="btn btn-secondary">Hire Me</a>
+          <a href="#portfolio" class="btn btn-primary">
+            <i class="fas fa-code" aria-hidden="true"></i> View My Work
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-paper-plane" aria-hidden="true"></i> Hire Me
+          </a>
+          <a
+            href="/cv/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+            aria-label="Download CV (opens in new tab)"
+          >
+            <i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV
+          </a>
+        </div>
+
+        <div class="hero-stats" role="list" aria-label="Career highlights">
+          <div class="stat-item" role="listitem">
+            <span class="stat-number" data-target="3" data-suffix="+">0+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-number" data-target="20" data-suffix="+">0+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-item" role="listitem">
+            <span class="stat-number" data-target="5" data-suffix="">0</span>
+            <span class="stat-label">Companies</span>
+          </div>
         </div>
       </div>
-      <div class="hero-image">
-        <div class="image-container">
-          <img
-            src="{{ '/assets/images/profile.jpeg' | relative_url }}"
-            alt="Sandesh Nilas Khatiwada"
-          />
-          <div class="accent-circle"></div>
+
+      <!-- Right: Profile Image -->
+      <div class="hero-image" data-reveal data-delay="200">
+        <div
+          class="profile-wrapper"
+          role="img"
+          aria-label="Photo of Sandesh Nilas Khatiwada"
+        >
+          <div class="profile-ring" aria-hidden="true"></div>
+          <div class="profile-ring ring-2" aria-hidden="true"></div>
+          <div class="profile-img-container">
+            <img
+              src="{{ '/assets/images/profile.jpeg' | relative_url }}"
+              alt="Sandesh Nilas Khatiwada — Senior Full Stack Engineer"
+              width="380"
+              height="380"
+              loading="eager"
+            />
+          </div>
+          <div class="floating-badge badge-1" aria-hidden="true">
+            <i class="fab fa-node-js"></i> Node.js
+          </div>
+          <div class="floating-badge badge-2" aria-hidden="true">
+            <i class="fab fa-react"></i> React
+          </div>
+          <div class="floating-badge badge-3" aria-hidden="true">
+            <i class="fab fa-aws"></i> AWS
+          </div>
         </div>
       </div>
     </div>
   </div>
+
+  <a
+    href="#about"
+    class="scroll-indicator"
+    aria-label="Scroll down to About section"
+  >
+    <span></span>
+  </a>
 </section>

@@ -1,46 +1,190 @@
-<section class="about" id="about">
+<section class="about" id="about" aria-labelledby="about-title">
   <div class="container">
-    <div class="about-content">
-      <div class="about-image">
-        <img
-          src="{{ '/assets/images/profile.jpeg' | relative_url }}"
-          alt="About Sandesh"
-        />
+    <div class="about-grid">
+      <!-- Image Column -->
+      <div class="about-image-col" data-reveal>
+        <div class="about-img-wrapper">
+          <img
+            src="{{ '/assets/images/profile.jpeg' | relative_url }}"
+            alt="Sandesh Nilas Khatiwada — Senior Full Stack Engineer based in Kathmandu, Nepal"
+            width="360"
+            height="480"
+            loading="lazy"
+          />
+          <div class="about-img-badge">
+            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            Kathmandu, Nepal
+          </div>
+        </div>
       </div>
-      <div class="about-text">
-        <h2 class="section-title">Why Hire Me</h2>
-        <p class="about-description">
-          As a Full-Stack Developer, I specialize in building comprehensive web
-          solutions from concept to deployment. With experience working with
-          both international and local clients, I bring expertise in:
+
+      <!-- Text Column -->
+      <div class="about-text-col" data-reveal data-delay="200">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title" id="about-title">
+          Senior Full Stack Engineer &amp; Technical Lead
+        </h2>
+
+        <p class="about-bio">
+          I'm a Full Stack Engineer dedicated to building high-performance,
+          scalable web applications that bridge the gap between complex backend
+          architecture and intuitive user experiences. With deep expertise
+          across PERN and MERN stacks, I specialize in transforming business
+          requirements into robust, containerized solutions.
+        </p>
+        <p class="about-bio">
+          Beyond individual contribution, I thrive in technical leadership —
+          mentoring junior talent, architecting CI/CD pipelines on VPS
+          environments, and streamlining Agile workflows to increase delivery
+          predictability. I've built data-driven platforms for U.S. immigration
+          analytics and led cross-functional teams in high-growth environments.
         </p>
 
-        <div class="expertise-areas">
-          <div class="expertise-item">
-            <i class="fas fa-code"></i>
-            <h3>Full-Stack Development</h3>
-            <p>
-              Building scalable applications using modern frameworks and
-              technologies
-            </p>
-          </div>
+        <!-- Tech Badges -->
+        <div class="tech-badges" role="list" aria-label="Core technologies">
+          <span class="tech-badge" role="listitem"
+            ><i class="fab fa-node-js" aria-hidden="true"></i> Node.js</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fab fa-react" aria-hidden="true"></i> React /
+            Next.js</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fas fa-database" aria-hidden="true"></i> PostgreSQL</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fas fa-leaf" aria-hidden="true"></i> MongoDB</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fab fa-docker" aria-hidden="true"></i> Docker</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fab fa-aws" aria-hidden="true"></i> AWS</span
+          >
+          <span class="tech-badge" role="listitem"
+            ><i class="fas fa-code" aria-hidden="true"></i> TypeScript</span
+          >
+        </div>
 
-          <div class="expertise-item">
-            <i class="fas fa-mobile-alt"></i>
-            <h3>Mobile Development</h3>
-            <p>Creating responsive web apps and native mobile applications</p>
-          </div>
-
-          <div class="expertise-item">
-            <i class="fas fa-database"></i>
-            <h3>Backend Systems</h3>
-            <p>Designing robust APIs and efficient database architectures</p>
+        <!-- Skill Bars -->
+        <div class="skills-section" aria-label="Technical skill levels">
+          <h3 class="skills-heading">Proficiency</h3>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Node.js / Express</span>
+                <span class="skill-percent">95%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="95"
+                  role="progressbar"
+                  aria-valuenow="95"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">React / Next.js</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="92"
+                  role="progressbar"
+                  aria-valuenow="92"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">PostgreSQL / MongoDB</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="88"
+                  role="progressbar"
+                  aria-valuenow="88"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="85"
+                  role="progressbar"
+                  aria-valuenow="85"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">Docker / CI/CD</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="82"
+                  role="progressbar"
+                  aria-valuenow="82"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="skill-name">AWS (Lambda, S3, CloudFront)</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-bar">
+                <div
+                  class="skill-fill"
+                  data-width="80"
+                  role="progressbar"
+                  aria-valuenow="80"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                ></div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="cta-buttons">
-          <a href="#portfolio" class="btn btn-primary">View My Work</a>
-          <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+        <div class="about-cta">
+          <a href="#portfolio" class="btn btn-primary">
+            <i class="fas fa-folder-open" aria-hidden="true"></i> View Portfolio
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-comments" aria-hidden="true"></i> Let's Talk
+          </a>
+          <a
+            href="/cv/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+            aria-label="Download CV as PDF (opens in new tab)"
+          >
+            <i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV
+          </a>
         </div>
       </div>
     </div>

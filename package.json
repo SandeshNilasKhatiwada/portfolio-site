@@ -1,0 +1,28 @@
+{
+  "name": "portfolio-site",
+  "version": "1.0.0",
+  "description": "A modern, responsive personal portfolio and resume website built with Jekyll, featuring a bold orange and black theme with smooth animations and modern typography.",
+  "scripts": {
+    "build": "jekyll build",
+    "serve": "jekyll serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SandeshNilasKhatiwada/portfolio-site.git"
+  },
+  "keywords": [
+    "portfolio",
+    "jekyll",
+    "static-site",
+    "personal-website"
+  ],
+  "author": "Sandesh Nilas Khatiwada <ksandresh1@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SandeshNilasKhatiwada/portfolio-site/issues"
+  },
+  "homepage": "https://github.com/SandeshNilasKhatiwada/portfolio-site#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
